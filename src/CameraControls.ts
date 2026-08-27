@@ -555,8 +555,8 @@ export class CameraControls extends EventDispatcher {
 			) {
 
 				const elRect = this._domElement.getBoundingClientRect();
-				const left = event.clientX / elRect.width;
-				const top = event.clientY / elRect.height;
+				const left = ( event.clientX - elRect.left ) / elRect.width;
+				const top = ( event.clientY - elRect.top ) / elRect.height;
 
 				// check if the interactiveArea contains the drag start position.
 				if (
@@ -735,8 +735,8 @@ export class CameraControls extends EventDispatcher {
 			) {
 
 				const elRect = this._domElement.getBoundingClientRect();
-				const left = event.clientX / elRect.width;
-				const top = event.clientY / elRect.height;
+				const left = ( event.clientX - elRect.left ) / elRect.width;
+				const top = ( event.clientY - elRect.top ) / elRect.height;
 
 				// check if the interactiveArea contains the drag start position.
 				if (
